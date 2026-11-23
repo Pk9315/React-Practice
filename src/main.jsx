@@ -15,7 +15,8 @@ import './index.css'
 // import MathOpt1 from './mathOpt1.jsx'
 // import Function from './function.jsx'
 // import MathOpt2 from './mathOpt2.jsx'
-import Function1 from './function1.jsx'
+// import Function1 from './function1.jsx'
+import Function2 from './function2.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <Component /> */}
@@ -32,7 +33,8 @@ createRoot(document.getElementById('root')).render(
     {/* <MathOpt1 /> */}
     {/* <MathOpt2 /> */}
     {/* <Function /> */}
-    <Function1 />
+    {/* <Function1 /> */}
+    <Function2 />
 
   </StrictMode>,
 )
