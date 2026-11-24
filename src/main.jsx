@@ -6,6 +6,7 @@ import './index.css'
 // import Exercise from './exercise.jsx'
 // import Exercise1 from './exercise1.jsx'
 // import Props from './props.jsx'
+import Props3 from './props3.jsx'
 // import Props1 from './props1.jsx'
 // import Props2 from './props2.jsx'
 // import Webpage from './webpage.jsx'
@@ -16,7 +17,7 @@ import './index.css'
 // import Function from './function.jsx'
 // import MathOpt2 from './mathOpt2.jsx'
 // import Function1 from './function1.jsx'
-import Function2 from './function2.jsx'
+// import Function2 from './function2.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <Component /> */}
@@ -34,7 +35,8 @@ createRoot(document.getElementById('root')).render(
     {/* <MathOpt2 /> */}
     {/* <Function /> */}
     {/* <Function1 /> */}
-    <Function2 />
+    {/* <Function2 /> */}
+    <Props3 />
 
   </StrictMode>,
 )
