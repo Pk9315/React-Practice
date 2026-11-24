@@ -6,7 +6,8 @@ import './index.css'
 // import Exercise from './exercise.jsx'
 // import Exercise1 from './exercise1.jsx'
 // import Props from './props.jsx'
-import Props3 from './props3.jsx'
+// import Props3 from './props3.jsx'
+import Props4 from './props4.jsx'
 // import Props1 from './props1.jsx'
 // import Props2 from './props2.jsx'
 // import Webpage from './webpage.jsx'
@@ -36,7 +37,7 @@ createRoot(document.getElementById('root')).render(
     {/* <Function /> */}
     {/* <Function1 /> */}
     {/* <Function2 /> */}
-    <Props3 />
-
+    {/* <Props3 /> */}
+<Props4 />
   </StrictMode>,
 )
