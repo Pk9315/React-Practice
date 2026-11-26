@@ -7,11 +7,14 @@ import './index.css'
 // import Exercise1 from './exercise1.jsx'
 // import Props from './props.jsx'
 // import Props3 from './props3.jsx'
-import Props4 from './props4.jsx'
+// import Props4 from './props4.jsx'
 // import Props1 from './props1.jsx'
 // import Props2 from './props2.jsx'
 // import Webpage from './webpage.jsx'
 // import Webpage1 from './webpage1.jsx'
+// import Webpage2 from './webPage2.jsx'
+// import Webpage3 from './webpage3.jsx'
+import Webpage4 from './webpage4.jsx'
 // import Blog from './blog.jsx'
 // import MathOpt from './mathsOpt.jsx'
 // import MathOpt1 from './mathOpt1.jsx'
@@ -30,6 +33,9 @@ createRoot(document.getElementById('root')).render(
    {/* <Props2 /> */}
    {/* <Webpage /> */}
     {/* <Webpage1 /> */}
+    {/* <Webpage2 />  */}
+     {/* <Webpage3 />  */}
+     <Webpage4 />
     {/* <Blog /> */}
     {/* <MathOpt /> */}
     {/* <MathOpt1 /> */}
@@ -38,6 +44,6 @@ createRoot(document.getElementById('root')).render(
     {/* <Function1 /> */}
     {/* <Function2 /> */}
     {/* <Props3 /> */}
-<Props4 />
+{/* <Props4 /> */}
   </StrictMode>,
 )

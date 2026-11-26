@@ -91,6 +91,11 @@ const UserProfileCard = (userInfo) => {
     )
 }
 
+const Students = ({name, age}) =>{
+    return(
+        <h1>{name} - {age}</h1>
+    )
+}
 export default function App(){
     return(
         <>
@@ -99,6 +104,9 @@ export default function App(){
         <MovieInformation title = "The Godfather" director = "Francis Ford Coppola" releaseDate = "March 24, 1972"/>
         <ProductFeatures name= "Smartwatch" color = "Black" size = "Medium"/>
         <UserProfileCard name = "Alice" email = "alice@example.com" role = "Admin" />
+        <Students name = "Rohit" age = {24} />
+        <Students name = "Sanjeet" age = {25}/>
+        <Students name = "Vijay" age = {24} />
         </>
     )
 }
