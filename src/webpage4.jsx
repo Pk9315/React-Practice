@@ -42,7 +42,7 @@ export default function App(){
     const blog = {
         id: 1,
         title: "The Importance of learning React",
-        author: "John Doe",
+        author: "Jane Doe",
         date: "March 1, 2024",
         content: "Lorem ipsum dolor sit amet consectetur adipisicing elit...",
     }
