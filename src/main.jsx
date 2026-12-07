@@ -14,7 +14,7 @@ import './index.css'
 // import Webpage1 from './webpage1.jsx'
 // import Webpage2 from './webPage2.jsx'
 // import Webpage3 from './webpage3.jsx'
-import Webpage4 from './webpage4.jsx'
+// import Webpage4 from './webpage4.jsx'
 // import Blog from './blog.jsx'
 // import MathOpt from './mathsOpt.jsx'
 // import MathOpt1 from './mathOpt1.jsx'
@@ -22,6 +22,7 @@ import Webpage4 from './webpage4.jsx'
 // import MathOpt2 from './mathOpt2.jsx'
 // import Function1 from './function1.jsx'
 // import Function2 from './function2.jsx'
+import Function3 from './Function3.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <Component /> */}
@@ -35,7 +36,7 @@ createRoot(document.getElementById('root')).render(
     {/* <Webpage1 /> */}
     {/* <Webpage2 />  */}
      {/* <Webpage3 />  */}
-     <Webpage4 />
+     {/* <Webpage4 /> */}
     {/* <Blog /> */}
     {/* <MathOpt /> */}
     {/* <MathOpt1 /> */}
@@ -43,6 +44,7 @@ createRoot(document.getElementById('root')).render(
     {/* <Function /> */}
     {/* <Function1 /> */}
     {/* <Function2 /> */}
+     <Function3 />
     {/* <Props3 /> */}
 {/* <Props4 /> */}
   </StrictMode>,

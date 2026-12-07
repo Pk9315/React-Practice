@@ -1,82 +1,96 @@
 import './App.css'
 
-const ArrayOperation = () =>{
+const ArrayOperations = () =>{
     const numbers = [1,2,3,4,5]
     let sum = 0
     let maximum = numbers[0]
     let minimum = Infinity
-    for(let i = 0; i < numbers.length; i++){
-        sum += numbers[i]
-        if(numbers[i] > maximum){
-            maximum = numbers[i]
-        }
+    for(let i =0; i <numbers.length; i++){
         if(numbers[i] < minimum){
             minimum = numbers[i]
         }
     }
-    
-    return(
-        <div>
-            <h1>Array Operation</h1>
-            <p>{`The sum of all the numbers: ${sum}`}</p>
-            <p>{`The sum of all numbers average: ${sum/numbers.length}`}</p>
-            <p>Maximum: {maximum}</p>
-            <p>Minimum: {minimum}</p>
-        </div>
-    )
-}
-const ObjectManipulation = () =>{
-    const person = {
-        name: "Sarah",
-        age: 28,
-        city: "New york",
+    for(let i=1; i<numbers.length; i++){
+        if(numbers[i] > maximum){
+            maximum = numbers[i]
+        }
     }
-    person.age = 29
+    for(let i=0; i<numbers.length; i++){
+        sum += numbers[i]
+    }
+    let average = sum / numbers.length
     return(
-        <div>
-            <h1>Person Details</h1>
-            <p>Name: {person.name}</p>
-            <p>Age: {person.age}</p>
-            <p>City: {person.city}</p>
-        </div>
+        <>
+        <h1>Array Operation</h1>
+        <p>Sum: {sum}</p>
+        <p>Average: {average}</p>
+        <p>Maximum: {maximum}</p>
+        <p>Minimum: {minimum}</p>
+        </>
     )
 }
+const ObjectManipulation = () => {
+    const person = {
+
+    name: "Sarah",
+
+    age: 28,
+
+    city: "New York",
+
+  };
+ const updatedPerson = {
+    ...person, age: 29
+ }
+  return(
+    <>
+    <h2>Person Details</h2>
+    <p>Name: {updatedPerson.name}</p>
+    <p>Age: {updatedPerson.age}</p>
+    <p>City: {updatedPerson.city}</p>
+    </>
+  )
+}
+
 const SquareArea = () =>{
-    const sqaure = 5
+    const square = 5
+    const areaOfSquare = square * square
     return(
-        <div>
-            <h2>Area of square</h2>
-            <p>{`The Area of Square is: ${sqaure * sqaure}`}</p>
-        </div>
+        <>
+        <h2>Area of square</h2>
+        <p>Area of square: {areaOfSquare}</p>
+        </>
     )
 }
 const CapitalizeString = () =>{
     const string = "hello world"
+    let capitalizeStrings = string.toUpperCase()
     return(
-        <div>
-            <h2>Capitalize Text</h2>
-            <p>{string.toLocaleUpperCase()}</p>
-        </div>
-    )
+        <>
+        <h2>Capitalize Text</h2>
+        <p>{capitalizeStrings}</p>
+        </>
+    ) 
 }
 const CircleArea = () =>{
-    const circle = 8
-    const areaOfCircle = circle * circle * 3.14
+    const areaCircle = 8
+    const areaOfCircle = 3.14 * areaCircle * areaCircle
     return(
-        <div>
-            <h2>Area of circle</h2>
-            <p>{`The Area of circle is: ${areaOfCircle}`}</p>
-        </div>
+        <>
+
+        <h2>Area of circle</h2>
+        <p>The Area of circle is: {areaOfCircle}</p>
+        </>
     )
 }
-export default function CalculateMath(){
+export default function App(){
     return(
-        <main>
-            <ArrayOperation />
-            <ObjectManipulation />
-            <SquareArea />
-            <CapitalizeString />
-            <CircleArea />
-        </main>
+        <>
+        <ArrayOperations />
+        <ObjectManipulation />
+        <SquareArea />
+        <CapitalizeString />
+        <CircleArea />
+        </>
     )
 }

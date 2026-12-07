@@ -1,68 +1,69 @@
-import './App.css'
+const RandomNumber =() =>{
+    const numbers = (Math.random() * 100) + 1
 
-const RandomNumber = () =>{
-    const number = Math.random()
     return(
-        <div>
-            <p>{number}</p>
-        </div>
+        <>
+        <p>Random Numbers: {Math.floor(numbers)}</p>
+        </>
     )
 }
-const AbsoluteValue = () =>{
-    const numbers = -10
+const AbsoluteValue = () => {
+    const number = -10
+    const absValue = Math.abs(number)
     return(
-        <div>
-            <p>Absolute Value: {Math.abs(numbers)}</p>
-        </div>
+        <>
+        <p>Absolute: {absValue}</p>
+        </>
     )
 }
-const SumOfEvenNumbers=() => {
+
+const SumOfEvenNumbers = () =>{
     const numbers = [1, 2, 3, 4, 5, 6, 7]
-    let sumOfEven = 0
-    for(let i = 0; i < numbers.length; i++){
+    let sum = 0
+    for(let i=0; i<numbers.length; i++){
         if(numbers[i] % 2 === 0){
-            sumOfEven += numbers[i]
+            sum += numbers[i]
         }
     }
     return(
-        <div>
-            <p>{`Sum of Even Number: ${sumOfEven}`}</p>
-        </div>
+        <>
+        <p>Sum: {sum}</p>
+        </>
     )
 }
-const SqaureParameter = () =>{
-    const square = 5
-    const parameter = 4 * square
-    return(
-        <div>
-            <h1>Square Parameter Calculator</h1>
-            <p>side of length: {square}</p>
-            <p>parameter: {parameter}</p>
-        </div>
-    )
-}
-const CurrencyConverter = () =>{
-    const usDollar = 50
-    const exchangeAmount = 74.5
-    const indianRupees = usDollar * exchangeAmount
-    return(
-        <div>
-            <h1>Currency Converter</h1>
-            <p>Amount in USD: {usDollar}</p>
-            <p>Exchange Amount: {`1 USD = ${exchangeAmount}`}</p>
-            <p>Amount in INR: {indianRupees}</p>
-        </div>
-    )
 
-}
-export default function CalculateMath(){
+const SquareParameter = () =>{
+    const side = 5
+    const parameterSqaure = 4 * side
     return(
-        <main>
-            <RandomNumber />
-            <AbsoluteValue />
-            <SumOfEvenNumbers />
-            <SqaureParameter />
-            <CurrencyConverter />
-        </main>
+        <>
+        <h1>Square Perimeter Calculator</h1>
+        <p>Side Length: {side}</p>
+        <p>Perimeter: {parameterSqaure}</p>
+        </>
+    )
+}
+const CurrencyConverter = () => {
+    const usdAmount = 50
+    let usCurrency = 74.5
+    const inrAmount = usdAmount * usCurrency
+    return(
+        <>
+        <h1>Currency Converter</h1>
+        <p>Amount in USD: {usdAmount}</p>
+        <p>Exchange Rate: 1 USD = {usCurrency}</p>
+        <p>Amount in INR: {inrAmount}</p>
+        </>
+    )
+}
+export default function App(){
+    return(
+        <>
+        <RandomNumber />
+        <AbsoluteValue />
+        <SumOfEvenNumbers /> 
+        <SquareParameter />
+        <CurrencyConverter />
+        </>
     )
 }
