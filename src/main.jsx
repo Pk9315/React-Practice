@@ -22,7 +22,8 @@ import './index.css'
 // import MathOpt2 from './mathOpt2.jsx'
 // import Function1 from './function1.jsx'
 // import Function2 from './function2.jsx'
-import Function3 from './Function3.jsx'
+// import Function3 from './Function3.jsx'
+import Condition1 from './conditional1.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <Component /> */}
@@ -44,8 +45,9 @@ createRoot(document.getElementById('root')).render(
     {/* <Function /> */}
     {/* <Function1 /> */}
     {/* <Function2 /> */}
-     <Function3 />
+     {/* <Function3 /> */}
     {/* <Props3 /> */}
 {/* <Props4 /> */}
+<Condition1 />
   </StrictMode>,
 )
