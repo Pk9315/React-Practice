@@ -23,7 +23,11 @@ import './index.css'
 // import Function1 from './function1.jsx'
 // import Function2 from './function2.jsx'
 // import Function3 from './Function3.jsx'
-import Condition1 from './conditional1.jsx'
+// import Condition1 from './conditional1.jsx'
+// import Condition2 from './condition2.jsx'
+// import CombinedRevision from './combinedRevision.jsx'
+// import StudentDashboard from './StudentDashboard.jsx'
+import Product from './product.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <Component /> */}
@@ -48,6 +52,11 @@ createRoot(document.getElementById('root')).render(
      {/* <Function3 /> */}
     {/* <Props3 /> */}
 {/* <Props4 /> */}
-<Condition1 />
+{/* <Condition1 /> */}
+{/* <Condition2 /> */}
+
+{/* <CombinedRevision /> */}
+{/* <StudentDashboard /> */}
+<Product />
   </StrictMode>,
 )
